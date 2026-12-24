@@ -21,18 +21,11 @@
 
 ### Salesforce
 
-![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)
-![Apex](https://img.shields.io/badge/Apex-1797C0?style=for-the-badge)
-![LWC](https://img.shields.io/badge/LWC-0D9DDA?style=for-the-badge)
-![Marketing Cloud](https://img.shields.io/badge/Marketing_Cloud-F5871F?style=for-the-badge)
-![Data Cloud](https://img.shields.io/badge/Data_Cloud-5A3FC0?style=for-the-badge)
+![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white) ![Apex](https://img.shields.io/badge/Apex-1797C0?style=for-the-badge) ![LWC](https://img.shields.io/badge/LWC-0D9DDA?style=for-the-badge) ![Marketing Cloud](https://img.shields.io/badge/Marketing_Cloud-F5871F?style=for-the-badge) ![Data Cloud](https://img.shields.io/badge/Data_Cloud-5A3FC0?style=for-the-badge)
 
 ### AI and Collaboration
 
-![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-111111?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
-![Slack](https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=slack&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-111111?style=for-the-badge&logo=modelcontextprotocol&logoColor=white) ![Slack](https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=slack&logoColor=white) ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
 
 ### Languages and Tools
 
