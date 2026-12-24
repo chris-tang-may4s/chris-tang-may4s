@@ -17,6 +17,17 @@
 
 ---
 
+## 📜 Certifications
+
+![Claude Certified Architect](https://img.shields.io/badge/Claude_Certified_Architect-Foundations-D97757?style=for-the-badge&logo=claude&logoColor=white) ![Salesforce Certified](https://img.shields.io/badge/Salesforce_Certified-Data_360_Consultant-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)
+
+| Certification | Issuer | Issued |
+| --- | --- | --- |
+| **Claude Certified Architect – Foundations** | Anthropic | Aug 2026 |
+| **Salesforce Certified Data 360 Consultant** | Salesforce | Oct 2026 |
+
+---
+
 ## 🛠️ Skills and Technologies
 
 ### Salesforce
